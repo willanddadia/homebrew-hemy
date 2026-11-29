@@ -1,6 +1,6 @@
 cask "hemy" do
-  version "1.0.5"
-  sha256 "ef83d3a7f835ead97f5b970768ceb106cbe82da59757e020444cf6d9d4d63205"
+  version "1.0.6"
+  sha256 "6c5c774e937e3cd2569e9c2c5981f6ccb89856b14c4b3d70de8a36e1add75d0a"
 
   url "https://github.com/willanddadia/homebrew-hemy/releases/download/v#{version}/Hemy-#{version}.dmg"
   name "Hemy"
